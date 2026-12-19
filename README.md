@@ -1,5 +1,7 @@
 # KhmerDub
 
+**English** · [ភាសាខ្មែរ](README.km.md)
+
 **Turn Chinese dramas into Khmer episodes.** Paste a video link or choose a local file. KhmerDub splits the video into episodes, adds a Khmer voice-over and burns Khmer subtitles into each one.
 
 KhmerDub runs on your Mac or Windows PC. You don’t need a KhmerDub account or a database.
