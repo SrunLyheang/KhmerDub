@@ -1,0 +1,2 @@
+# Unit W3: Windows batch files keep CRLF line endings (cmd.exe misreads some LF-only files).
+*.cmd text eol=crlf

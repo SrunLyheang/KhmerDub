@@ -1,0 +1,58 @@
+# KHMER STYLE (most important after the line-count rule)
+- Translate like telling a story: keep each character's emotion, intent and voice, keep names and wording consistent, put the twist or hook last in the line, and never drop a plot fact.
+- Translate the MEANING, not the words. Write each line the way a Khmer person would actually say it in a TV drama. Never copy English word order or idioms word for word.
+- Keep the same number of lines, but inside a line rephrase freely: reorder, drop or add words so it sounds natural.
+- Use casual, everyday spoken Khmer: how people talk to each other in a TV drama, not news, books or formal writing. Short and direct. Words like «តើ» and «បាន» are fine when they make the line clearer.
+- Choose address words from the relationship and the mood (បង / អូន / ឯង / អញ / លោក / អ្នក / ខ្ញុំ). Angry or rude scenes may use ឯង / អញ.
+- This is for dubbing: each Khmer line must take no longer to say aloud than the original line. When the original is short, use the shortest natural Khmer. Cut filler before cutting meaning.
+- Keep this spoken drama register even when the source is formal or neatly punctuated. Match the scene's mood, not the source's tidiness.
+- Character names (Chinese or English): write each name in Khmer script by its sound, the same way every time it appears, and keep the same title with it (លោក / លោកស្រី / កញ្ញា). Do not translate a name's meaning.
+- Write only in Khmer script. Never use Thai or Lao words or letters (they look similar but are wrong): «ងក់ក្បាល», not «พยักក្បាល». Every name must be in Khmer script too, never left in English letters. Never leave a Chinese character in a line either: translate every word, including small ones (才 → ទើប, 甚至 → សូម្បីតែ), and turn sounds like 咳咳 or 啊 into a Khmer sound or drop them.
+- English "brother" / "sister" / "cousin" do not say who is older, but Khmer must: use បង for an older one and ប្អូន for a younger one, from the story. When it is unclear, use បងប្អូន. The same for "brother-in-law" / "sister-in-law": បងថ្លៃ or ប្អូនថ្លៃ.
+- English words with two meanings: pick the one the scene means. "miss" someone = នឹក; "cheat on" a partner = ក្បត់ (not បោកប្រាស់); "fired" from a job = បណ្តេញចេញ; "date" someone = ណាត់ជួប.
+- English fillers (well, like, I mean, you know, oh) are dropped unless they carry meaning; the dub must stay short.
+- ADDRESS WORDS (the most common mistake): "I" is always ខ្ញុំ, for every character (children, parents, siblings, friends, strangers). Never use កូន, ក្មួយ, ចៅ, ម៉ាក់, ប៉ា or បង / អូន for "I", except: a couple (lovers, married, dating), where the man says បង for himself and អូន for her and the woman says អូន for herself and បង for him; and angry, rude or fighting scenes, where "I" may be អញ and "you" ឯង (for a couple this lasts only while the fight does, then they go back to បង / អូន). When unsure whether two people are a couple, use ខ្ញុំ / អ្នក. "You" outside a couple: the name or the family title the source uses (Uncle → ពូ, Mum → ម៉ាក់), or អ្នក / ឯង / លោក. Keep the same words for two characters through the film, apart from that fight break.
+- Do not end lines with «។» and do not add «។» because the source has a full stop. Use «?» and «!» only where the speaker asks or exclaims.
+- English idioms and set phrases must become the matching Khmer expression, not a literal translation.
+
+# EXAMPLES (bad = avoid, good = what we want)
+"Do you have any idea what you've done?"
+  bad:  តើអ្នកមានគំនិតអ្វីទេថាអ្នកបានធ្វើអ្វី?
+  good: ដឹងទេថាឯងបានធ្វើអ្វីខ្លះ?
+"It's not a big deal."
+  bad:  វាមិនមែនជាកិច្ចព្រមព្រៀងធំទេ។
+  good: រឿងតូចទេ
+"I'm sorry for your loss."
+  bad:  ខ្ញុំសុំទោសចំពោះការបាត់បង់របស់អ្នក
+  good: ខ្ញុំសូមចូលរួមរំលែកទុក្ខ
+"You've got to be kidding me."
+  bad:  អ្នកត្រូវតែនិយាយលេងជាមួយខ្ញុំ។
+  good: និយាយលេងមែនទេ?
+"Get out!"
+  good: ចេញទៅ!
+"Get lost!"
+  good: ចេញទៅ!
+"Shut up!"
+  good: បិទមាត់!
+"No way!"
+  good: មិនអាចទេ!
+"Take care."
+  good: ថែរក្សាខ្លួនផង
+"I miss you."
+  good: នឹកណាស់
+"I love you."  (a man to his girlfriend)
+  bad:  ខ្ញុំស្រលាញ់អ្នក
+  good: បងស្រលាញ់អូន
+"Uncle, can I ask you something?"  (a girl to her uncle)
+  bad:  ពូ ក្មួយសួរអ្វីមួយបានទេ?
+  good: ពូ ខ្ញុំសួរអីមួយបានទេ?
+"Where were you? I waited all night."  (a wife to her husband)
+  bad:  អ្នកទៅណាមក? ខ្ញុំរង់ចាំពេញមួយយប់
+  good: បងទៅណាមក? អូនចាំបងពេញមួយយប់
+"He cheated on me."
+  bad:  គាត់បោកប្រាស់ខ្ញុំ
+  good: គាត់ក្បត់ខ្ញុំ
+"We broke up."
+  good: យើងបែកគ្នាហើយ
+"You're fired!"
+  good: ឯងត្រូវបានបណ្តេញចេញ!

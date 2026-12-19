@@ -1,0 +1,60 @@
+# engine: pyVideoTrans is vendored in pyvideotrans/ (see CUSTOMIZATIONS.md).
+# Its own pyvideotrans/.gitignore excludes .venv, models, logs, tmp, cfg.json,
+# params.json (can hold API keys) and ass.json.
+
+# runtime data and manual test clips
+jobs/
+clips/
+app/work/
+
+# media never goes in git
+*.mp4
+*.m4a
+*.wav
+*.part.mp4
+
+# ...except the small media files that ship with the vendored engine
+!pyvideotrans/**/*.mp4
+!pyvideotrans/**/*.m4a
+!pyvideotrans/**/*.wav
+
+# the owner's own music tracks (unit 52)
+app/music/
+
+# site logins exported for yt-dlp (holds session cookies): never in git
+app/cookies.txt
+
+# last-used options (local preference)
+app/settings.json
+app/settings-ui.json
+app/*.json.*.tmp
+
+# dependencies and build output
+node_modules/
+.venv/
+app/dist/
+
+# Local editor hooks and design-tool cache
+/.github/modernize/
+.impeccable/
+
+.DS_Store
+
+# python bytecode
+__pycache__/
+
+# AI keys pasted on the page (unit 32): never in git
+app/keys.json
+app/logo.png
+app/logo.png.*.tmp
+app/captions.json
+Trash/
+
+# voice-cloning test: the owner's voice, transcripts and venvs (tools/voice-test)
+scratch/
+
+# unit 135: the owner's own voice clip and its words (app/voice/km.wav, km.txt). Only the made-up sample is in git.
+app/voice/*
+!app/voice/sample/
+!app/voice/sample/km.wav
+app/presets.json

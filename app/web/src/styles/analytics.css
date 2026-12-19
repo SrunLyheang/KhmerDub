@@ -1,0 +1,119 @@
+main:has(.ana) { max-width: 1600px; }
+.ana { display: grid; gap: var(--sp-4); min-width: 0; }
+.ana-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--sp-3); }
+.ana-refresh { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3); }
+.ana-toolbar { display: grid; gap: var(--sp-3); }
+.ana-toolbar-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3); }
+.ana-filter { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.ana-filter-chip { display: inline-flex; align-items: center; gap: var(--sp-2); min-height: 40px; padding: 0 var(--sp-3); border: 1px solid var(--line-strong); border-radius: var(--r-inner); background: transparent; color: var(--ink); font: inherit; font-size: var(--fs-sm); font-weight: 600; cursor: pointer; }
+.ana-filter-chip:hover { border-color: var(--ink-muted); }
+.ana-filter-chip[aria-checked='true'] { border-color: var(--accent-edge); background: var(--accent-subtle); color: var(--accent-ink); }
+.ana-custom { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--sp-3); }
+.ana-custom input[type='date'] { min-height: 44px; background: var(--bg); color: var(--ink); border: 1px solid var(--line-strong); border-radius: var(--r-inner); padding: var(--sp-2) var(--sp-3); font: inherit; }
+.ana-cards-pick { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-5); border: 1px solid var(--line-strong); border-radius: var(--r-inner); padding: var(--sp-2) var(--sp-4); }
+
+.is-facebook { --plat: var(--accent-edge); }
+.is-tiktok { --plat: var(--ink); }
+.is-youtube { --plat: var(--warning); }
+.ana-dot-logo { width: 10px; height: 10px; border-radius: 50%; background: var(--plat, var(--ink-muted)); flex: none; }
+
+.ana-layout { display: grid; gap: var(--sp-5); min-width: 0; }
+.ana-main, .ana-side { display: grid; gap: var(--sp-4); align-content: start; min-width: 0; }
+.ana-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3); }
+.ana-card { display: grid; gap: var(--sp-1); align-content: start; padding: var(--sp-4); background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--r-outer); min-width: 0; }
+.ana-card-label { font-size: var(--fs-sm); color: var(--ink-muted); font-weight: 600; }
+.ana-card-value { font-size: var(--fs-2xl); font-weight: 700; line-height: 1.15; }
+.ana-card-meta { font-size: var(--fs-xs); color: var(--ink-muted); }
+.ana-change { justify-self: start; display: inline-flex; gap: 4px; padding: 2px var(--sp-2); border-radius: var(--r-innermost); font-size: var(--fs-xs); font-weight: 600; color: var(--ink-muted); background: var(--surface-sunken); }
+.ana-change.is-up { color: var(--success); background: var(--success-subtle); }
+.ana-change.is-down { color: var(--danger); background: var(--danger-subtle); }
+
+.ana-box-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-2); }
+.ana-box-title, .ana-panel-title { font-size: var(--fs-md); display: inline-flex; align-items: center; gap: var(--sp-2); }
+
+.ana-chart { display: grid; gap: var(--sp-2); margin: 0; min-width: 0; }
+.ana-legend { display: flex; gap: var(--sp-4); font-size: var(--fs-xs); color: var(--ink-muted); }
+.ana-key { display: inline-flex; align-items: center; gap: var(--sp-1); }
+.ana-swatch { display: inline-block; width: 14px; height: 3px; border-radius: 2px; background: var(--accent-edge); }
+.ana-swatch.is-prev { background: var(--ink-muted); }
+.ana-plot { position: relative; min-height: 240px; border-radius: var(--r-inner); touch-action: pan-y; }
+.ana-grid { stroke: var(--line-strong); stroke-width: 1; }
+.ana-axis { fill: var(--ink-muted); font-size: var(--fs-xs); font-family: var(--font-sans); }
+.ana-line { fill: none; stroke: var(--accent-edge); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.ana-line.is-prev { stroke: var(--ink-muted); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.ana-cross { stroke: var(--ink-muted); stroke-width: 1; stroke-dasharray: 2 3; }
+.ana-dot { fill: var(--surface); stroke: var(--accent-edge); stroke-width: 2; }
+.ana-dot.is-prev { stroke: var(--ink-muted); }
+.ana-tip { position: absolute; top: 8px; display: grid; gap: 2px; padding: var(--sp-2) var(--sp-3); background: var(--surface-sunken); border: 1px solid var(--line-strong); border-radius: var(--r-inner); box-shadow: var(--shadow-float); font-size: var(--fs-xs); pointer-events: none; white-space: nowrap; }
+.ana-tip-date { font-weight: 700; }
+.ana-tip-row { display: inline-flex; align-items: center; gap: var(--sp-1); }
+
+.ana-table-wrap { overflow-x: auto; }
+.ana-table { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
+.ana-table th { text-align: left; font-size: var(--fs-xs); color: var(--ink-muted); font-weight: 600; padding: var(--sp-2); border-bottom: 1px solid var(--line-strong); white-space: nowrap; }
+.ana-table td { padding: var(--sp-2); border-bottom: 1px solid var(--line-strong); vertical-align: middle; }
+.ana-table tr[aria-selected='true'] td { background: var(--accent-subtle); }
+.ana-post { display: flex; gap: var(--sp-3); align-items: center; width: 100%; min-height: 44px; padding: 0; background: none; border: 0; color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
+.ana-post:hover .ana-post-topic { color: var(--accent-ink); }
+.ana-rank { flex: none; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: var(--surface-sunken); font-size: var(--fs-xs); font-weight: 700; }
+.ana-post-text { display: grid; gap: 2px; min-width: 0; }
+.ana-post-topic { font-weight: 600; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.ana-platform { display: inline-flex; align-items: center; gap: var(--sp-2); white-space: nowrap; }
+.ana-vcell { display: grid; gap: 4px; min-width: 80px; }
+.ana-bar-track { display: block; height: 6px; border-radius: 3px; background: var(--surface-sunken); overflow: hidden; }
+.ana-bar-fill { display: block; height: 100%; border-radius: 3px; background: var(--plat, var(--accent)); }
+.ana-pager { display: inline-flex; align-items: center; gap: var(--sp-2); }
+
+.ana-detail { display: grid; gap: var(--sp-3); }
+.ana-detail-head { display: flex; gap: var(--sp-3); align-items: flex-start; }
+.ana-detail-title { display: grid; gap: 2px; min-width: 0; }
+.ana-detail-title h3 { font-size: var(--fs-md); overflow-wrap: anywhere; }
+.ana-detail-title a { color: var(--accent-ink); display: inline-flex; gap: 4px; align-items: center; }
+.ana-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-2); }
+.ana-facts div { padding: var(--sp-2) var(--sp-3); background: var(--surface-sunken); border-radius: var(--r-inner); }
+.ana-facts dt { font-size: var(--fs-xs); color: var(--ink-muted); }
+.ana-facts dd { font-weight: 700; font-size: var(--fs-lg); }
+
+.ana-digest { border: 1px solid var(--line-strong); border-radius: var(--r-inner); background: var(--surface-sunken); }
+.ana-digest-head { display: flex; width: 100%; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 var(--sp-3); background: none; border: 0; color: var(--ink); font: inherit; font-weight: 600; cursor: pointer; }
+.ana-digest-list { display: grid; gap: var(--sp-1); padding: 0 var(--sp-3) var(--sp-3) var(--sp-5); list-style: disc; font-size: var(--fs-sm); }
+.ana-insights { display: grid; gap: var(--sp-3); }
+.ana-insight { display: grid; gap: var(--sp-2); padding: var(--sp-3); border: 1px solid var(--line-strong); border-radius: var(--r-inner); background: var(--surface-sunken); }
+.ana-insight .ana-chip { color: var(--success); background: var(--success-subtle); }
+.ana-insight.is-down .ana-chip { color: var(--warning); background: var(--warning-subtle); }
+.ana-insight .ana-evidence .ana-chip { color: var(--ink-muted); background: var(--surface); }
+.ana-insight-top { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-2); }
+.ana-chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px var(--sp-2); border-radius: var(--r-innermost); font-size: var(--fs-xs); font-weight: 600; color: var(--accent-ink); background: var(--accent-subtle); }
+.ana-more { display: inline-flex; align-items: center; gap: 4px; min-height: 32px; background: none; border: 0; color: var(--ink-muted); font: inherit; font-size: var(--fs-xs); font-weight: 600; cursor: pointer; }
+.ana-more[aria-expanded='true'] .icon { transform: rotate(180deg); }
+.ana-insight-title { font-size: var(--fs-sm); line-height: 1.4; }
+.ana-insight-body { font-size: var(--fs-sm); color: var(--ink-muted); }
+.ana-insight-more { display: grid; gap: var(--sp-2); }
+.ana-evidence { display: flex; flex-wrap: wrap; gap: var(--sp-1); }
+.ana-subhead { font-size: var(--fs-xs); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-muted); }
+.ana-actions { display: grid; gap: 2px; padding-left: var(--sp-5); list-style: decimal; font-size: var(--fs-sm); }
+.ana-bars { display: grid; gap: var(--sp-2); }
+.ana-bar { display: grid; gap: var(--sp-1); width: 100%; padding: var(--sp-3); border: 1px solid var(--line-strong); border-radius: var(--r-inner); background: transparent; color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
+.ana-bar:hover { border-color: var(--ink-muted); }
+.ana-bar[aria-pressed='true'] { border-color: var(--accent-edge); background: var(--accent-subtle); }
+.ana-bar-head { display: flex; align-items: center; gap: var(--sp-2); }
+.ana-bar-name { font-weight: 600; flex: 1; }
+.ana-bar-value { font-weight: 700; }
+.ana-bar-meta { font-size: var(--fs-xs); color: var(--ink-muted); }
+
+.ana-skeleton { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--sp-3); }
+.ana-skeleton span { height: 96px; border-radius: var(--r-outer); background: var(--surface); border: 1px solid var(--line-strong); animation: ana-pulse 1.4s ease-in-out infinite; }
+@keyframes ana-pulse { 50% { opacity: 0.5; } }
+@media (prefers-reduced-motion: reduce) { .ana-skeleton span { animation: none; } }
+
+@media (max-width: 639px) {
+  .ana-col-total, .ana-col-rate, .ana-col-platform { display: none; }
+}
+@media (min-width: 640px) {
+  .ana-metrics, .ana-skeleton { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ana-facts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (min-width: 1200px) {
+  .ana-layout { grid-template-columns: minmax(0, 1fr) 360px; }
+  .ana-side { position: sticky; top: calc(var(--header-h) + var(--sp-4)); align-self: start; }
+}

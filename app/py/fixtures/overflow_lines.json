@@ -1,0 +1,41 @@
+{
+ "_about": "Real overflow lines from two test runs (slow video off): each with the line after it. Seconds. window = the line in the source SRT, clip = the dub clip after the speed-up, start = where it starts in the finished part, slot = to the next line's start. reported_overflow = what sync-report.json said.",
+ "lines": [
+  {"job": "002271", "line": 19, "reported_overflow": 1.68, "clips": [
+    {"line": 19, "window": 2.04, "clip": 3.72, "start": 43.4, "slot": 3.72},
+    {"line": 20, "window": 1.52, "clip": 1.68, "start": 47.12, "slot": 1.68}
+  ]},
+  {"job": "002271", "line": 34, "reported_overflow": 1.03, "clips": [
+    {"line": 34, "window": 2.14, "clip": 3.17, "start": 102.41, "slot": 3.5},
+    {"line": 35, "window": 1.74, "clip": 1.92, "start": 105.91, "slot": 1.92}
+  ]},
+  {"job": "002271", "line": 42, "reported_overflow": 2.37, "clips": [
+    {"line": 42, "window": 2.18, "clip": 4.55, "start": 124.98, "slot": 6.73},
+    {"line": 43, "window": 0.5, "clip": 0.67, "start": 131.71, "slot": 0.67}
+  ]},
+  {"job": "002271", "line": 74, "reported_overflow": 1.43, "clips": [
+    {"line": 74, "window": 1.94, "clip": 3.37, "start": 224.81, "slot": 3.74},
+    {"line": 75, "window": 2.36, "clip": 2.72, "start": 228.55, "slot": 2.72}
+  ]},
+  {"job": "002271", "line": 93, "reported_overflow": 1.82, "clips": [
+    {"line": 93, "window": 3.16, "clip": 4.98, "start": 290.64, "slot": 4.98},
+    {"line": 94, "window": 1.8, "clip": 2.06, "start": 295.62, "slot": 2.06}
+  ]},
+  {"job": "281876", "line": 131, "reported_overflow": 1.26, "clips": [
+    {"line": 131, "window": 1.7, "clip": 2.96, "start": 351.38, "slot": 3.58},
+    {"line": 132, "window": 1.98, "clip": 1.97, "start": 354.96, "slot": 2.12}
+  ]},
+  {"job": "281876", "line": 149, "reported_overflow": 1.08, "clips": [
+    {"line": 149, "window": 2.0, "clip": 3.08, "start": 404.35, "slot": 3.08},
+    {"line": 150, "window": 2.1, "clip": 1.88, "start": 407.43, "slot": 2.32}
+  ]},
+  {"job": "281876", "line": 156, "reported_overflow": 1.08, "clips": [
+    {"line": 156, "window": 1.88, "clip": 2.96, "start": 425.01, "slot": 5.93},
+    {"line": 157, "window": 3.18, "clip": 2.98, "start": 430.94, "slot": 3.4}
+  ]},
+  {"job": "281876", "line": 159, "reported_overflow": 1.14, "clips": [
+    {"line": 159, "window": 3.1, "clip": 4.24, "start": 436.18, "slot": 6.44},
+    {"line": 160, "window": 2.3, "clip": 1.77, "start": 442.62, "slot": 2.5}
+  ]}
+ ]
+}

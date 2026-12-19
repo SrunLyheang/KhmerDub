@@ -1,0 +1,20 @@
+{
+ "_about": "15 real long-pause lines from two test runs: span and pause from sync-report.json, text from the source SRT. Two spaces in a text mark where recognition joined two segments. The speech around the pause is NOT in the bundle; tests place it.",
+ "lines": [
+  {"job": "002271", "line": 30, "start": 90.73, "end": 95.59, "pause": 2.99, "text": "Ma 'am, I'll take all these vegetables.  From then on"},
+  {"job": "002271", "line": 51, "start": 148.3, "end": 152.49, "pause": 3.12, "text": "I won't say it. Hmm.  Gigi"},
+  {"job": "002271", "line": 59, "start": 177.78, "end": 181.56, "pause": 1.12, "text": "You crazy woman.  Up at six for breakfast"},
+  {"job": "002271", "line": 78, "start": 235.5, "end": 239.53, "pause": 2.09, "text": "where do we start?  Solve this system of linear equations"},
+  {"job": "002271", "line": 82, "start": 247.45, "end": 251.49, "pause": 2.36, "text": "You can't even do middle school level?  Wrong"},
+  {"job": "002271", "line": 84, "start": 256.19, "end": 260.71, "pause": 2.7, "text": "Nobody asked for comfort.  Uncle Fu"},
+  {"job": "002271", "line": 88, "start": 267.43, "end": 276.18, "pause": 3.34, "text": "80 yen isn't much, but it's better than sitting around.  Mingyuan"},
+  {"job": "002271", "line": 95, "start": 297.66, "end": 303.1, "pause": 3.62, "text": "I'll teach you.  Alright then"},
+  {"job": "281876", "line": 79, "start": 207.15, "end": 210.71, "pause": 1.26, "text": "Madam, what brings you here?  I'm here to dress her for the wedding"},
+  {"job": "281876", "line": 100, "start": 262.88, "end": 266.34, "pause": 1.54, "text": "He said it himself.  I hope you get everything you wanted"},
+  {"job": "281876", "line": 109, "start": 286.22, "end": 289.26, "pause": 1.54, "text": "who'll care about this junk?  Mother"},
+  {"job": "281876", "line": 126, "start": 336.94, "end": 339.4, "pause": 1.27, "text": "too.  Young Lord Pei"},
+  {"job": "281876", "line": 143, "start": 386.06, "end": 390.35, "pause": 2.19, "text": "silver, or medicine shops.  If that's your answer"},
+  {"job": "281876", "line": 144, "start": 390.47, "end": 394.07, "pause": 1.54, "text": "mother -in -law, then we'll take our leave.  Mother"},
+  {"job": "281876", "line": 188, "start": 525.32, "end": 528.48, "pause": 1.43, "text": "Then let him come.  In three days"}
+ ]
+}

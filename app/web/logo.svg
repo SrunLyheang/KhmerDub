@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="KhmerDub">
+  <path fill="#38BDF8" d="M8 2h16a6 6 0 0 1 6 6v12a6 6 0 0 1-6 6H13l-5 4.5V26a6 6 0 0 1-6-6V8a6 6 0 0 1 6-6z"/>
+  <path fill="#082F49" d="M8.5 6h5v6h5V6h5v16h-5v-6h-5v6h-5z"/>
+  <path fill="#38BDF8" d="M10.25 8h1.5v1.5h-1.5zm0 5.25h1.5v1.5h-1.5zm0 5.25h1.5V20h-1.5zm10-10.5h1.5v1.5h-1.5zm0 5.25h1.5v1.5h-1.5zm0 5.25h1.5V20h-1.5z"/>
+</svg>

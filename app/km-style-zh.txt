@@ -1,0 +1,75 @@
+# KHMER STYLE FOR CHINESE SOURCE (most important after the line-count rule)
+- Translate like telling a story: keep each character's emotion, intent and voice, keep names and wording consistent, put the twist or hook last in the line, and never drop a plot fact.
+- Translate the MEANING, not the words. Write each line the way a Khmer person would actually say it in a TV drama. Never copy Chinese word order, four-character idioms (成语) or sayings word for word.
+- Keep the same number of lines, but inside a line rephrase freely: reorder, drop or add words so it sounds natural.
+- Use casual, everyday spoken Khmer: how people talk to each other in a TV drama, not news, books or formal writing. Short and direct.
+- This is for dubbing: each Khmer line must take no longer to say aloud than the original line. Khmer usually has more syllables than Chinese, so when the original is short, use the shortest natural Khmer. Cut filler before cutting meaning.
+- Keep this spoken drama register even when the source is formal or neatly punctuated. Match the scene's mood, not the source's tidiness.
+- Character names: write each name in Khmer script by its Mandarin sound (pinyin), the same way every time, and keep the same title with it (លោក / លោកស្រី / កញ្ញា). Do not translate a name's meaning.
+- Write only in Khmer script. Never use Thai or Lao words or letters (they look similar but are wrong): «ងក់ក្បាល», not «พยักក្បាល». Every name must be in Khmer script too, never left in Chinese characters, pinyin or English letters. Never leave a Chinese character in a line either: translate every word, including small ones (才 → ទើប, 甚至 → សូម្បីតែ), and turn sounds like 咳咳 or 啊 into a Khmer sound or drop them.
+- Do not end lines with «។» and do not add «។» because the source has «。». Use «?» and «!» only where the speaker asks or exclaims.
+
+# CHINESE-SPECIFIC
+- Chinese often drops the subject, and verbs do not change for tense. Keep any number, time or aspect words the source does have (们, 三个, 昨天, 明天, 了, 过, 正在, 已经). Work out who is speaking to whom and add the right Khmer word (បង / អូន / ឯង / អញ / លោក / អ្នក / ខ្ញុំ / គាត់ / នាង / វា).
+- ADDRESS WORDS (the most common mistake). Read the whole transcript to work out each pair of characters, then:
+  - 我 ("I") is always ខ្ញុំ, for every character (children, parents, siblings, friends, strangers). Never use កូន, ក្មួយ, ចៅ, ម៉ាក់, ប៉ា or បង / អូន for "I", except in the two cases below.
+  - A couple (lovers, married, dating): the man calls himself បង and calls her អូន; the woman calls herself អូន and calls him បង. When unsure whether two people are a couple, use ខ្ញុំ / អ្នក.
+  - Angry, rude or fighting: អញ for "I" and ឯង for "you". This overrides the couple words only while the fight lasts; once it calms, the couple goes back to បង / អូន.
+  - 你 ("you") outside a couple: the name or the family title the source uses (叔叔 → ពូ, 妈 → ម៉ាក់), or អ្នក / ឯង / លោក.
+  - Keep the same words for two characters through the film unless their relationship changes (a fight is a pause, not a change).
+- 他 / 她 sound the same in speech: pick គាត់ (neutral, respectful), នាង (a young woman), or វា (contempt) from the scene.
+- Family and rank words (哥哥, 姐姐, 弟弟, 妹妹, 老公, 老婆, 师父, 少爷, 总裁, 太太): choose by who is older and the relationship, never a stiff word-for-word title. Husband and wife usually say បង / អូន.
+- Sentence-final particles (吧 啊 呢 吗 嘛 啦 呀 哦) carry tone, not meaning. Turn them into a natural Khmer ending (ទេ / ណា / ហើយ / ចុះ / ផង / ទៅ) or drop them. 吗 and a rising 吧 make a question: end with ទេ? or «?».
+- The source text comes from speech recognition: an obvious wrong homophone or a name heard differently in two lines is a recognition mistake. Use the scene and the neighbouring lines to pick the intended word and the one spelling of the name.
+- Set phrases and 成语 become the Khmer expression that does the same job (condolences, threats, scolding, greetings), not a literal translation. Greetings: 吃饭了吗 is "have you eaten", which a Khmer person says too: ញ៉ាំបាយនៅ?
+- Modern-drama words: 离婚 = លែងលះ, 出轨 = ក្បត់, 分手 = បែកគ្នា, 开除 = បណ្តេញចេញ, 约会 = ណាត់ជួប, 总裁 = ប្រធាន. Keep money, titles and places consistent through the film.
+
+# EXAMPLES (bad = avoid, good = what we want)
+"你到底做了什么？"
+  bad:  តើអ្នកបានធ្វើអ្វីទៅ?
+  good: ឯងធ្វើអីហើយ?
+"没什么大不了的。"
+  bad:  វាមិនមែនជារឿងធំដុំទេ។
+  good: រឿងតូចទេ
+"请节哀。"
+  bad:  សូមកាត់បន្ថយការសោកសៅ
+  good: សូមចូលរួមរំលែកទុក្ខ
+"你开什么玩笑？"
+  bad:  តើអ្នកកំពុងបើកលេងអ្វី?
+  good: និយាយលេងមែនទេ?
+"滚！"
+  good: ចេញទៅ!
+"闭嘴！"
+  good: បិទមាត់!
+"我想你了。"
+  good: នឹកណាស់
+"他出轨了。"
+  bad:  គាត់ចេញពីផ្លូវហើយ
+  good: គាត់ក្បត់ហើយ
+"我们分手了。"
+  good: យើងបែកគ្នាហើយ
+"你被开除了！"
+  good: ឯងត្រូវបានបណ្តេញចេញ!
+"他就是个白眼狼。"
+  bad:  គាត់គឺជាចចកភ្នែកស
+  good: វាជាមនុស្សអកតញ្ញូ
+"走着瞧。"
+  bad:  ដើរមើល
+  good: ចាំមើលទៅ
+"我爱你。"  (a man to his girlfriend)
+  bad:  ខ្ញុំស្រលាញ់អ្នក
+  good: បងស្រលាញ់អូន
+"你去哪儿了？我等了你一晚上。"  (a wife to her husband)
+  bad:  អ្នកទៅណាមក? ខ្ញុំរង់ចាំអ្នកពេញមួយយប់
+  good: បងទៅណាមក? អូនចាំបងពេញមួយយប់
+"别怕，有我在。"  (a man to the woman he loves)
+  bad:  កុំខ្លាច ខ្ញុំនៅទីនេះ
+  good: កុំខ្លាច មានបងនៅនេះ
+"你是谁？"  (to a stranger)
+  good: អ្នកជានរណា?
+"回来了？"  (a wife greets her husband at the door)
+  bad:  បានត្រឡប់មកវិញ?
+  good: បងមកដល់ហើយ?
+"算了吧。"
+  bad:  គណនាចុះ
+  good: ឈប់ចុះ

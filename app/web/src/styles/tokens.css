@@ -1,0 +1,99 @@
+/* "Studio": flat, square-ish, dense, light and dark, one sky-blue accent. Colours only from these tokens; a tint is a *-subtle token, never a new hex. No gradients, no glow, no shadows except on what floats (menus, toasts, the drag ghost). The accent rule: --accent is a FILL (primary button, selected segment, active tab line). Sky blue is too light for white text, so text and icons ON it use --on-accent; blue TEXT and links use --accent-ink; selected borders, a switch that is on and the focus ring use --accent-edge. */
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url('../../../../fonts/IBMPlexSans-400-latin.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url('../../../../fonts/IBMPlexSans-500-latin.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 600; font-display: swap; src: url('../../../../fonts/IBMPlexSans-600-latin.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url('../../../../fonts/IBMPlexSans-700-latin.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('../../../../fonts/IBMPlexMono-400-latin.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url('../../../../fonts/IBMPlexMono-500-latin.woff2') format('woff2'); }
+@font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 600; font-display: swap; src: url('../../../../fonts/IBMPlexMono-600-latin.woff2') format('woff2'); }
+@font-face {
+  font-family: 'Kantumruy Pro';
+  src: url('../../../../fonts/KantumruyPro-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #f5f8fb;
+  --surface: #ffffff;
+  --surface-sunken: #eef3f7;
+  --line: #dde5ec;
+  --line-strong: #c3cfd9;
+  --line-input: #8a9aa8;
+  --ink: #0f1720;
+  --ink-muted: #3f4b57;
+  --ink-subtle: #5f6b77;
+  --ink-inverse: #ffffff;
+  --accent: #38bdf8;
+  --accent-hover: #0ea5e9;
+  --on-accent: #082f49;
+  --accent-ink: #0369a1;
+  --accent-edge: #0284c7;
+  --accent-subtle: #e0f2fe;
+  --accent-line: #7dd3fc;
+  --selection: #bae6fd;
+  --seq1: #e0f2fe; --seq2: #bae6fd; --seq3: #7dd3fc; --seq4: #38bdf8; --seq5: #0369a1; --seq6: #075985;
+  --on-seq1: #0f1720; --on-seq2: #0f1720; --on-seq3: #0f1720; --on-seq4: #082f49; --on-seq5: #ffffff; --on-seq6: #ffffff;
+  --bar-hi: #0c4a6e; --bar-lo: #0284c7;
+  --success: #157a3a; /* spec #15803d, one step darker: it was 4.46:1 on --success-subtle */
+  --success-subtle: #e7f5ec;
+  --warning: #9a5b00;
+  --warning-subtle: #fdf3dd;
+  --danger: #c0262d;
+  --danger-subtle: #fbe7e8;
+  --mv1: #cfe6e8; --mv2: #f3d9de; --mv3: #e4d9f1; --mv4: #d7e1f3; --mv5: #d8ebdb; --mv6: #f1e0cb; --mv-ink: #16232c;
+  --player-bg: #161512;
+  --on-dark: #ffffff;
+  --on-dark-dashed: #ffffffb3;
+  --video-bg: #000000;
+  --scrim: #16151280;
+  --crop-dim: #0000008c; /* outside the crop box */
+  --hide-solid: #000000eb; /* the part editor's solid hide box */
+  --logo-ring: transparent;
+  --img-edge: #0000001a; /* a neutral hairline inside a picture's edge, so a pale frame does not melt into the page */
+  --sub-white: #ffffff; --sub-yellow: #ffe14d; --sub-red: #ff4d4d; --sub-cyan: #4de1ff; --sub-green: #6be36b; --sub-edge: #000000;
+
+  --font-sans: 'IBM Plex Sans', 'Kantumruy Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-km: 'Kantumruy Pro', 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, Menlo, 'Kantumruy Pro', monospace; /* times, sizes, counts, the small uppercase labels, log text */
+
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --sp-7: 48px;
+  --gap: 16px;
+  --inset: 8px;
+  --fs-xs: 12px; --fs-sm: 13px; --fs-body: 14px; --fs-md: 15px; --fs-lg: 18px; --fs-xl: 22px; --fs-2xl: 28px;
+  --r-outer: 8px; --r-inner: 6px; --r-innermost: 4px; --r-full: 9999px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1); --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-press: 160ms; --dur-pop: 180ms; --dur-fade: 150ms;
+  --shadow-float: 0 16px 40px -8px #16151259; /* the one shadow: what floats over the page */
+
+  --header-h: 60px; --nav-h: 64px; --page-max: 1680px; --page-pad: 24px; /* every page: width 100% up to --page-max */
+  --z-header: 10; --z-nav: 10; --z-player: 20; --z-menu: 30; --z-drawer: 35; --z-toast: 40;
+  --player-h: 0px; /* set from the Player with a ResizeObserver */
+}
+
+:root[data-theme='dark'] { color-scheme: dark; }
+:root[data-theme='light'] { color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #0b1117; --surface: #121a22; --surface-sunken: #18222c; --line: #233140; --line-strong: #33475a; --line-input: #5f7385;
+    --ink: #e8eef4; --ink-muted: #b3c0cc; --ink-subtle: #8b9aa8; --ink-inverse: #0b1117;
+    --accent: #38bdf8; --accent-hover: #7dd3fc; --on-accent: #04131c; --accent-ink: #7dd3fc; --accent-edge: #38bdf8; --accent-subtle: #0b2a3b; --accent-line: #1c5a7a; --selection: #0c4a6e;
+    --seq1: #0b2a3b; --seq2: #0c4a6e; --seq3: #075985; --seq4: #0369a1; --seq5: #0ea5e9; --seq6: #7dd3fc;
+    --on-seq1: #e8eef4; --on-seq2: #e8eef4; --on-seq3: #ffffff; --on-seq4: #ffffff; --on-seq5: #04131c; --on-seq6: #04131c; --bar-hi: #7dd3fc; --bar-lo: #0369a1;
+    --success: #5fd28a; --success-subtle: #12281b; --warning: #f2b544; --warning-subtle: #2a2113; --danger: #ff7a7f; --danger-subtle: #2e1719;
+    --mv1: #1f3a3d; --mv2: #4a1f2a; --mv3: #3a2246; --mv4: #1d2a4a; --mv5: #2a3a2e; --mv6: #45301c; --mv-ink: #ffffff;
+    --logo-ring: #ffffff99; --img-edge: #ffffff1a; --shadow-float: 0 16px 40px -8px #000000b3;
+  }
+}
+:root[data-theme='dark'], .ce {
+  --bg: #0b1117; --surface: #121a22; --surface-sunken: #18222c; --line: #233140; --line-strong: #33475a; --line-input: #5f7385;
+  --ink: #e8eef4; --ink-muted: #b3c0cc; --ink-subtle: #8b9aa8; --ink-inverse: #0b1117;
+  --accent: #38bdf8; --accent-hover: #7dd3fc; --on-accent: #04131c; --accent-ink: #7dd3fc; --accent-edge: #38bdf8; --accent-subtle: #0b2a3b; --accent-line: #1c5a7a; --selection: #0c4a6e;
+    --seq1: #0b2a3b; --seq2: #0c4a6e; --seq3: #075985; --seq4: #0369a1; --seq5: #0ea5e9; --seq6: #7dd3fc;
+    --on-seq1: #e8eef4; --on-seq2: #e8eef4; --on-seq3: #ffffff; --on-seq4: #ffffff; --on-seq5: #04131c; --on-seq6: #04131c; --bar-hi: #7dd3fc; --bar-lo: #0369a1;
+  --success: #5fd28a; --success-subtle: #12281b; --warning: #f2b544; --warning-subtle: #2a2113; --danger: #ff7a7f; --danger-subtle: #2e1719;
+  --mv1: #1f3a3d; --mv2: #4a1f2a; --mv3: #3a2246; --mv4: #1d2a4a; --mv5: #2a3a2e; --mv6: #45301c; --mv-ink: #ffffff;
+  --logo-ring: #ffffff99; --img-edge: #ffffff1a; --shadow-float: 0 16px 40px -8px #000000b3;
+}
+.ce { --clip: #1d5457; --clip-bar: #2a6e72; --clip-wave: #143b3e; --clip-edge: #3d8a8f; --clip-ink: #e6f4f4; --wave-zh: #6b7d8f; --wave-bg: #3e9c7c; --wave-mu: #b49cf2; --wave-mu-subtle: #211a36; } /* units 119-120: sound lanes, as the mockup */
